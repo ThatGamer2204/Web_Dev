@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <h1>Book Donation Form</h1>
+    <form>
+    <fieldset>
+        <legend>Donor Details</legend>
+        <label for="donor-name">Your Name:</label>
+        <input type="text" id="donor-name" name="donor_name" placeholder="Herodotus">
+        <br><br>
+        <label for="donor-id">Donor ID:</label>
+        <input type="password" id="donor-id" name="donor_id" placeholder="480BCE">
+        <br><br>
+        <label for="donation-date">Donation Date:</label>
+        <input type="date" id="donation-date" name="donation_date">
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Book Details</legend>
+        <label for="book-category">Book Category:</label>
+        <select id="book-category" name="book_category">
+        <option value="fiction">Fiction</option>
+        <option value="science">Science</option>
+        <option value="history">History</option>
+        <option value="education">Education</option>
+        </select>
+
+        <p>Book Condition:</p>
+        <input type="radio" id="like-new" name="book_condition" value="like_new">
+        <label for="like-new">Like New</label>
+        <input type="radio" id="good" name="book_condition" value="good">
+        <label for="good">Good</label>
+        <input type="radio" id="used" name="book_condition" value="used">
+        <label for="used">Used</label>
+
+        <br><br>
+
+        <label for="notes">Book Title or Notes:</label>
+        <br>
+        <textarea id="notes" name="notes" rows="4" cols="40" placeholder="Persian Fire by Tom Holland - Paperback copy, slight water damage from crossing the Hellespont."></textarea>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Drop-Off Day</legend>
+        <input type="checkbox" id="monday" name="dropoff_day" value="monday">
+        <label for="monday">Monday</label>
+        <input type="checkbox" id="wednesday" name="dropoff_day" value="wednesday">
+        <label for="wednesday">Wednesday</label>
+        <input type="checkbox" id="friday" name="dropoff_day" value="friday">
+        <label for="friday">Friday</label>
+    </fieldset>
+
+    <br>
+
+    <button type="submit">Donate My Book</button>
+    </form>
+</html>
