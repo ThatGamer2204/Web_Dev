@@ -1,0 +1,35 @@
+body{
+    background-color: blue;
+    font-family: 'Times New Roman', Times, serif;
+}
+.lalaland{
+    background-image: linear-gradient(to right, maroon,yellow);
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+}
+.napoleon{
+    background-image: linear-gradient(to left,pink,black);
+    color: whitesmoke;
+    border-radius: 0mm;
+}
+#tuff{
+    color: orange;
+    text-align: center;
+}
+#googoogaga{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    animation: circle;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+@keyframes circle{
+    to {
+        background-image: url(napoleon-bonaparte.jpg);
+        background-size: cover;
+    }
+    from {background-color: blue;}
+}
