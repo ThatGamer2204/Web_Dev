@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adventure Park Challenge</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+  
+  <style>
+    body {
+      background-color: aliceblue;
+      color: darkslategray;
+      font-family: 'Segoe UI';
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .park-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px lightgray;
+      border-top: 8px solid dodgerblue;
+    }
+
+    .section-box {
+      margin-top: 35px;
+      padding-top: 25px;
+      border-top: 2px dashed silver;
+    }
+
+    h1 { color: royalblue; }
+    h2 { color: teal; }
+    h3 { color: chocolate; }
+    h4 { color: rebeccapurple; }
+
+    small {
+      display: block;
+      font-size: 0.45em;
+      color: slategray;
+      margin-top: 6px;
+    }
+
+    dt {
+      font-weight: 700;
+      color: darkcyan;
+      margin-top: 12px;
+      font-size: 1.15rem;
+    }
+
+    dd {
+      margin-bottom: 12px;
+      color: dimgray;
+    }
+
+    mark {
+      background-color: gold;
+      color: black;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    code {
+      background-color: whitesmoke;
+      color: crimson;
+      padding: 3px 7px;
+      border-radius: 4px;
+      font-size: 0.95em;
+    }
+
+    pre {
+      background-color: midnightblue;
+      color: lightskyblue;
+      padding: 16px;
+      border-radius: 8px;
+      display: inline-block;
+      text-align: left;
+      margin-top: 10px;
+      font-size: 0.95rem;
+    }
+
+    blockquote {
+      background-color: ghostwhite;
+      border-left: 5px solid rebeccapurple;
+      padding: 16px 24px;
+      margin: 20px auto;
+      max-width: 600px;
+      font-style: italic;
+      color: darkslategray;
+      border-radius: 0 8px 8px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="park-container text-center">
+
+    <header>
+      <h1 class="display-1 fw-bold">
+        Apex Adventure Park
+        <small>Grand Opening Weekend Challenge</small>
+      </h1>
+      <p class="lead mt-3">
+        Welcome thrill-seekers! Explore our extreme rides, weekend passes, and essential safety rules before your visit.
+      </p>
+    </header>
+
+    <section class="section-box">
+      <h2 class="display-3">
+        Featured Rides &amp; Passes
+        <small>Choose your level of excitement</small>
+      </h2>
+      <dl class="mt-3">
+        <dt>SkyDrop Coaster</dt>
+        <dd>A 200-foot vertical drop coaster. <mark>Minimum height: 48 inches required.</mark></dd>
+
+        <dt>Rapid River Rafting</dt>
+        <dd>Navigate roaring class-IV rapids with your whole crew.</dd>
+
+        <dt>All-Access VIP Pass</dt>
+        <dd>Includes unlimited fast-track boarding and <mark>free locker rentals all weekend!</mark></dd>
+      </dl>
+    </section>
+
+    <section class="section-box">
+      <h3 class="display-4">
+        Safety Rules &amp; Gate Check-In
+        <small>Follow park guidelines for a safe trip</small>
+      </h3>
+      <p class="mt-3">
+        All visitors must follow <abbr title="Park Safety Authority">PSA</abbr> regulations and check in at the gate kiosk using command <code>CHECKIN --PASS</code>.
+      </p>
+      <p class="mb-1 fw-semibold">Weekend Park Schedule:</p>
+      <pre>
+GATE OPEN  : 09:00 AM
+PARADE     : 01:30 PM
+NIGHT SHOW : 08:45 PM
+GATE CLOSE : 10:00 PM</pre>
+    </section>
+
+    <section class="section-box">
+      <h4 class="display-5">
+        Explorer's Motto
+        <small>Words to adventure by</small>
+      </h4>
+      <blockquote class="blockquote">
+        <p class="mb-2">"Life is either a daring adventure or nothing at all."</p>
+        <footer class="blockquote-footer mt-1">Helen Keller</footer>
+      </blockquote>
+    </section>
+
+  </div>
+
+</body>
+</html>
