@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My safari page</title>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+        <style>
+            .carousel-item{
+                height: 200px;
+                text-align: center;
+                padding-top: 50px;
+                font-size: 50px;
+                border-radius: 10px;
+
+            }
+            #napoleon{
+                background-color: darkolivegreen;
+                color: white;
+            }
+            #napoleon-horse{
+                background-color: blue;
+                color: white;
+            }
+            #napoleon-saket{
+                background-color: orangered;
+                color: white;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div id="safari" class="carousel slide" data-ride="carousel">
+            <div class="carousel-inner">
+                <div id="napoleon" class="carousel-item active">🌿 Forest Safari</div>
+                <div id="napoleon-horse" class="carousel-item">🌊 Ocean Safari</div>
+                <div id="napoleon-saket" class="carousel-item">🏜️ Desert Safari</div>
+            </div>
+            <a class="carousel-control-prev" data-slide="prev" href="#safari"><span class="carousel-control-prev-icon"></span></a>
+            <a class="carousel-control-next" data-slide="next" href="#safari"><span class="carousel-control-next-icon"></span></a>
+            <ol class="carousel-indicators">
+                <li data-target="#safari" data-slide-to="0" class="active"></li>
+                <li data-target="#safari" data-slide-to="1"></li>
+                <li data-target="#safari" data-slide-to="2"></li>
+            </ol>
+        </div>
+        <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    </body>
+</html>
