@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Progress Dashboard</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+    
+    <div class="p-5 mb-4 bg-primary text-white rounded-3 shadow-sm">
+      <div class="container-fluid py-2">
+        <h1 class="display-5 fw-bold">Study Progress Dashboard</h1>
+        <p class="col-md-8 fs-5">
+          Track your completed lessons and overall progress across Math, Science, English, and Coding.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <button type="button" class="btn btn-primary">Math</button>
+              <span class="badge bg-secondary">8 / 10 Lessons Completed</span>
+            </div>
+            <div class="progress" style="height: 22px;">
+              <div class="progress-bar bg-primary" style="width: 80%;">80%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <button type="button" class="btn btn-success">Science</button>
+              <span class="badge bg-secondary">6 / 10 Lessons Completed</span>
+            </div>
+            <div class="progress" style="height: 22px;">
+              <div class="progress-bar bg-success" style="width: 60%;">60%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <button type="button" class="btn btn-warning text-dark">English</button>
+              <span class="badge bg-secondary">9 / 10 Lessons Completed</span>
+            </div>
+            <div class="progress" style="height: 22px;">
+              <div class="progress-bar bg-warning text-dark" style="width: 90%;">90%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <button type="button" class="btn btn-info text-dark">Coding</button>
+              <span class="badge bg-secondary">5 / 10 Lessons Completed</span>
+            </div>
+            <div class="progress" style="height: 22px;">
+              <div class="progress-bar bg-info text-dark" style="width: 50%;">50%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
